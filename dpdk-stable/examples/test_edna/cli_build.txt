@@ -1,0 +1,4 @@
+1. How to create build folder
+	meson setup build
+2. How to compiler project
+	ninja -C build
