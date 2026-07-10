@@ -1,0 +1,1 @@
+cmd_/root/Source_sriov/dma_ip_drivers/QDMA/linux-kernel/driver/src/qdma-vf.ko := ld -r -m elf_x86_64 -T ./scripts/module-common.lds --build-id  -o /root/Source_sriov/dma_ip_drivers/QDMA/linux-kernel/driver/src/qdma-vf.ko /root/Source_sriov/dma_ip_drivers/QDMA/linux-kernel/driver/src/qdma-vf.o /root/Source_sriov/dma_ip_drivers/QDMA/linux-kernel/driver/src/qdma-vf.mod.o

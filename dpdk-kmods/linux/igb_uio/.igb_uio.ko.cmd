@@ -1,0 +1,1 @@
+cmd_/root/Source_sriov/dpdk-kmods/linux/igb_uio/igb_uio.ko := ld -r -m elf_x86_64 -T ./scripts/module-common.lds --build-id  -o /root/Source_sriov/dpdk-kmods/linux/igb_uio/igb_uio.ko /root/Source_sriov/dpdk-kmods/linux/igb_uio/igb_uio.o /root/Source_sriov/dpdk-kmods/linux/igb_uio/igb_uio.mod.o
